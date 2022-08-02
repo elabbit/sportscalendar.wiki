@@ -86,5 +86,10 @@
    Acceptance Criteria:
    * There should be a `Delete` button when viewing an event written by the user.
 
-# Likes
-### View
+# Sports Events
+* I want to be able to select specific sports events and add them to a calendar.
+
+   Acceptance Criteria:
+   * There should be a different sports that can be selected that automatically fetch the event information.
+   * There should be an option to add these events to a specific calendar.
+
