@@ -16,5 +16,5 @@
 ## Feature 3 - Sports Events
 * Logged in users can look up sports events and add them to their calendars.
 
-## Bonus Features (To be implemented)
+## Bonus Feature
 * Sync with Google Calendar or iCalendar
