@@ -18,9 +18,3 @@
 
 ## Bonus Features (To be implemented)
 * Sync with Google Calendar or iCalendar
-
-
-
-Footer
-© 2022 GitHub, Inc.
-Footer navigation
